@@ -2,6 +2,8 @@
 
 A browser emulator of the Decca Navigator Mk 12 decometer bowl, working Decca chain 4C (North West Spanish) while a ship sails off the Costa da Morte, Galicia.
 
+**Try it online:** https://deccanavigator.github.io/decca-mk12-emulator/ ([Castellano](https://deccanavigator.github.io/decca-mk12-emulator/#es) · [Galego](https://deccanavigator.github.io/decca-mk12-emulator/#gl))
+
 The whole emulator is one file, `index.html`. Open it in any browser; it also works offline. It opens in English; the buttons at the top switch to Castellano or Galego, and adding `#es` or `#gl` to the address opens it in that language.
 
 ## What it does
