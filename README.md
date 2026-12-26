@@ -13,7 +13,7 @@ The whole emulator is one file, `index.html`. Open it in any browser; it also wo
 - Push buttons LOCK, REF, TEST and HOLD, chain selector, V/MP switch, ZERO and RESET controls, PANEL and L.I. lamp dimmers.
 - MP lane identification sequence: 5 flashes every 2.5 s, as in the Mk 12 manual.
 - Chart of Galicia with the Decca lattice. Tap the chart to send the ship there, or follow the Camariñas–Muros route. Speed and time factor (×1, ×10, ×60) can be changed.
-- Aids that the original set did not have (start calibrated, show flash number, adjust decometers on lock) are optional and off by default.
+- Aids that the original set did not have are optional: start calibrated (on by default), show flash number and adjust decometers on lock (both off by default). With start calibrated off, the decometers, sector and vernier start with a random zero error, as on a set that has not been adjusted.
 
 ## Using it
 
