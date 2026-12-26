@@ -383,10 +383,10 @@ function frame(){const t=now(),dt=Math.min(0.1,t-tPrev);tPrev=t;
  /* lamp + LI */
  let lamp=false,k=-1;
  if(S.locked){k=Math.floor(ct/2.5);if(k<5&&ct-k*2.5<1)lamp=true;else if(k>=5)k=-1;
-  if(k>=0&&k!==S.lastFlash){S.lastFlash=k;PAT.forEach(p=>p.kick=rnd(0.02));S.flLbl=['f1','f2','f3','f4','f5'][k];
+  if(k>=0&&k!==S.lastFlash){S.lastFlash=k;S.flLbl=['f1','f2','f3','f4','f5'][k];
    if(!S.btn.hold){clack();
     if(k===0){S.secRaw=0;S.verRaw=0}
-    else if(k<=3){const p=PAT[k-1],phi=mod(nTrue(p,ship.pos),p.N)/p.N*360;S.secRaw=phi+rnd(4);S.verRaw=phi+rnd(0.4)}
+    else if(k<=3){const p=PAT[k-1],phi=mod(nTrue(p,ship.pos),p.N)/p.N*360;S.secRaw=phi;S.verRaw=phi}
     else{S.secRaw=Math.random()*360;S.verRaw=Math.random()*60}}}
   if(k<0&&ct>12){S.lastFlash=-1;S.flLbl='gap'}
   S.secTgt=S.secRaw+S.secErr;S.verTgt=S.verRaw+S.verErr;
